@@ -56,7 +56,7 @@ begin
     if (rst)
         new_key <= 16'b0;
     else
-        new_key <= plntxt;    
+        new_key <= key;    
 end
 
 //Loads next plaintext into register that is used in the algorithm
